@@ -5,10 +5,10 @@ import type { Lesson } from "@/app/models/curriculum.model"
 
 const mockLesson: Lesson = {
   id: "test-lesson",
-  unitId: 1,
+  unit: 1,
+  level: 1,
+  stage: "A1",
   title: "Pelajaran Tes",
-  unitTitle: "Unit 1",
-  color: "primary",
   questions: [
     {
       type: "choice",

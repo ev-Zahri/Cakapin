@@ -1,4 +1,3 @@
-import "@testing-library/jest-dom/vitest"
 import { revalidatePath } from "next/cache"
 import { redirect, usePathname } from "next/navigation"
 import {vi} from "vitest"
