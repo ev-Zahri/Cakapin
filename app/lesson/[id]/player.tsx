@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { useState, useTransition } from "react";
-import { finishLesson, type FinishResult } from "../../actions";
+import { finishLesson, type FinishResult } from "../../actions/lesson.action";
 import { GameIcon, type IconName } from "../../components/game-icon";
 import { Button } from "../../components/ui/button";
 import { Card } from "../../components/ui/card";
-import type { Lesson } from "../../lib/curriculum";
+import type { Lesson } from "../../models/curriculum.model";
 
 type Feedback = { correct: boolean; answer: string } | null;
 

@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Suspense } from "react";
-import { logout } from "../actions";
+import { logout } from "../actions/auth.action";
 import { GameIcon } from "../components/game-icon";
 import { getSessionUid } from "../lib/session";
-import { getUser } from "../lib/users";
+import { getUser } from "../repositories/user.repository";
 
 export const instant = false;
 

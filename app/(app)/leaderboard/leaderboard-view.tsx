@@ -6,7 +6,7 @@ import { GameIcon } from "../../components/game-icon";
 import { StatBar } from "../../components/stats";
 import { Button } from "../../components/ui/button";
 import { Card } from "../../components/ui/card";
-import type { User } from "../../lib/users";
+import type { User } from "../../models/user.model";
 
 export interface PeringkatProps {
   user: User;

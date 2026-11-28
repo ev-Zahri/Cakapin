@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { getLesson, isUnlocked, pickQuestions } from "../../lib/curriculum";
-import { requireUser } from "../../lib/users";
+import { getLesson, isUnlocked, pickQuestions } from "../../repositories/curriculum.repository";
+import { requireUser } from "../../repositories/user.repository";
 import { GameIcon } from "../../components/game-icon";
 import { LessonPlayer } from "./player";
 

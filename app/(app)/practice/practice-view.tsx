@@ -7,8 +7,8 @@ import { GameIcon } from "../../components/game-icon";
 import { StatBar } from "../../components/stats";
 import { Button } from "../../components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "../../components/ui/card";
-import type { User } from "../../lib/users";
-import type { Lesson } from "../../lib/curriculum";
+import type { User } from "../../models/user.model";
+import type { Lesson } from "../../models/curriculum.model";
 
 export interface WordItem {
   id: string;

@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getGoogleTokens, getGoogleUser } from "@/app/lib/google-auth";
 import { createSession } from "@/app/lib/session";
-import { newUserDoc, userIdFromEmail, users, withDefaults, type UserDoc } from "@/app/lib/users";
+import { newUserDoc, userIdFromEmail, users, withDefaults } from "@/app/repositories/user.repository";
+import type { UserDoc } from "@/app/models/user.model";
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;

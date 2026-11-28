@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import crypto from "node:crypto";
 import { FieldValue } from "firebase-admin/firestore";
 import { db } from "@/app/lib/firebase";
-import { users } from "@/app/lib/users";
+import { users } from "@/app/repositories/user.repository";
 
 export async function POST(req: NextRequest) {
   try {

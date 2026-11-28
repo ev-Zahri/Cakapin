@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import type { FormState } from "../actions";
+import type { FormState } from "../actions/auth.action";
 import { GameIcon } from "./game-icon";
 import { LegalModal } from "./legal-modal";
 

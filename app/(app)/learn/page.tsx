@@ -2,8 +2,8 @@ import { Suspense } from "react";
 
 export const instant = false;
 
-import { nextLesson, units } from "../../lib/curriculum";
-import { getRank, requireUser } from "../../lib/users";
+import { nextLesson, units } from "../../repositories/curriculum.repository";
+import { getRank, requireUser } from "../../repositories/user.repository";
 import { BelajarView } from "./learn-view";
 
 export default async function BelajarPage() {

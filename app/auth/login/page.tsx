@@ -1,4 +1,4 @@
-import { login } from "../../actions";
+import { login } from "../../actions/auth.action";
 import { AuthForm } from "../../components/auth-form";
 
 export default function MasukPage() {

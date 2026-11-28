@@ -2,12 +2,12 @@
 
 import Link from "next/link";
 import { motion } from "motion/react";
-import { DAILY_XP_GOAL, type Unit, type Lesson } from "../../lib/curriculum";
+import { DAILY_XP_GOAL, type Unit, type Lesson } from "../../models/curriculum.model";
 import { StatBar } from "../../components/stats";
 import { GameIcon } from "../../components/game-icon";
 import { Button } from "../../components/ui/button";
 import { Card, CardContent } from "../../components/ui/card";
-import type { User } from "../../lib/users";
+import type { User } from "../../models/user.model";
 
 interface BelajarViewProps {
   user: User;

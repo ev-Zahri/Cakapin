@@ -2,9 +2,9 @@ import { Suspense } from "react";
 
 export const instant = false;
 
-import { DAILY_XP_GOAL } from "../../lib/curriculum";
-import { COSTUMES, LEAGUES, MONTHLY_TARGET, daysLeftInMonth, leagueFor } from "../../lib/shop";
-import { getRank, requireUser, thisMonth, today } from "../../lib/users";
+import { DAILY_XP_GOAL } from "../../models/curriculum.model";
+import { COSTUMES, LEAGUES, MONTHLY_TARGET, daysLeftInMonth, leagueFor } from "../../models/shop.model";
+import { getRank, requireUser, thisMonth, today } from "../../repositories/user.repository";
 import { StatBar } from "../../components/stats";
 import { MisiView, type MisiProps } from "./quest-view";
 

@@ -4,13 +4,13 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { buyCostume, buyItem, claimMonthly, claimQuest, equipCostume, createGemPayment } from "../../actions";
-import { verifyAndSettlePayment } from "../../lib/payment";
+import { buyCostume, buyItem, claimMonthly, claimQuest, equipCostume } from "../../actions/shop.action";
+import { createGemPayment, verifyAndSettlePayment } from "../../actions/payment.action";
 import { ActionButton } from "../../components/action-button";
 import { GameIcon, type IconName } from "../../components/game-icon";
 import { Button } from "../../components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "../../components/ui/card";
-import { SHOP } from "../../lib/shop";
+import { SHOP } from "../../models/shop.model";
 
 declare global {
   interface Window {

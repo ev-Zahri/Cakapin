@@ -2,8 +2,8 @@ import { Suspense } from "react";
 
 export const instant = false;
 
-import { requireUser } from "../../lib/users";
-import { getUserTransactions } from "../../lib/transactions";
+import { getUserTransactions } from "../../repositories/transaction.repository";
+import { requireUser } from "../../repositories/user.repository";
 import { PengaturanView } from "./setting-view";
 
 export default async function PengaturanPage() {

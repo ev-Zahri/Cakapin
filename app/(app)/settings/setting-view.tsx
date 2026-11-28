@@ -8,9 +8,9 @@ import { Button } from "../../components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "../../components/ui/card";
 import { Input } from "../../components/ui/input";
 import { Label } from "../../components/ui/label";
-import type { User } from "../../lib/users";
-import type { PaymentTransaction } from "../../lib/transactions";
-import { verifyAndSettlePayment } from "../../lib/payment";
+import type { User } from "../../models/user.model";
+import type { PaymentTransaction } from "../../models/transaction.model";
+import { verifyAndSettlePayment } from "../../actions/payment.action";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 

@@ -2,8 +2,8 @@ import { Suspense } from "react";
 
 export const instant = false;
 
-import { getLeaderboard, getRank, requireUser } from "../../lib/users";
-import { leagueFor } from "../../lib/shop";
+import { leagueFor } from "../../models/shop.model";
+import { getLeaderboard, getRank, requireUser } from "../../repositories/user.repository";
 import { PeringkatView } from "./leaderboard-view";
 
 export default async function PeringkatPage() {

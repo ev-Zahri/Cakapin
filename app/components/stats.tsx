@@ -1,4 +1,4 @@
-import type { User } from "../lib/users";
+import type { User } from "../models/user.model";
 import { GameIcon } from "./game-icon";
 
 /** Kapsul status: rangkaian, permata, nyawa. */
