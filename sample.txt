@@ -1,3 +1,5 @@
 Disini ada sample dari branch baru.
 
 ini bakalan collaps
+
+buat lagi skema merge
