@@ -1,3 +1,7 @@
 Disini ada sample dari branch baru.
 
 ini bakalan collaps
+
+Selesaikan proses merge di terminal dengan melakukan
+Selesaikan proses merge di terminal dengan melakukan
+Selesaikan proses merge di terminal dengan melakukan
