@@ -5,3 +5,4 @@ ini bakalan collaps
 Selesaikan proses merge di terminal dengan melakukan
 Selesaikan proses merge di terminal dengan melakukan
 Selesaikan proses merge di terminal dengan melakukan
+buat lagi skema merge
